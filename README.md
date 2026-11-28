@@ -149,3 +149,18 @@ git pull
 ## ทำไม่ทันในคาบ
 
 ทำต่อที่บ้านได้ ต้อง push ให้ครบ และส่งใน Google Classroom ภายในศุกร์ที่ 4 ธ.ค. 2569 เวลา 23:59 น.
+
+## บันทึกของฉัน
+
+### สิ่งที่ได้เรียนรู้จาก Lab 01
+1. **DevTools & Network Tab**: เข้าใจการทำงานของ HTTP Request (`GET /data.json`), ตรวจสอบ Status Code 200, Method และ Response Payload
+2. **DOM Manipulation ใน JavaScript**: การเลือก element ด้วย `querySelector`, การสร้างแท็กใหม่ด้วย `createElement`, การกำหนดข้อความด้วย `textContent` และการต่อเข้ากับ DOM tree ด้วย `appendChild`
+3. **Automated Testing (Vitest)**: การรัน test เพื่อตรวจความถูกต้องของทั้งโครงสร้าง HTML และการทำงานของ JavaScript แบบไม่ต้องกดรีเฟรชหน้าเว็บทดสอบด้วยมือ
+4. **Git & GitHub Flow**: การจัดการโค้ดอย่างเป็นระบบผ่าน Branching, Commit Message ที่สื่อความหมาย, และการเปิด Pull Request เพื่อตรวจสอบโค้ดก่อนรวมเข้า Branch หลัก
+
+### โจทย์ท้าทาย: เงื่อนไขแบบ Given / When / Then สำหรับ CP5
+
+> **Scenario: การแสดงผลรายการอุปกรณ์พร้อมสถานะ**
+> - **Given** มีข้อมูลอุปกรณ์ใน `data.json` ที่มีทั้งอุปกรณ์ที่ `available: true` (เช่น "กล้อง") และ `available: false` (เช่น "โปรเจกเตอร์")
+> - **When** หน้าเว็บโหลดข้อมูลเสร็จสิ้นและประมวลผลการแสดงผลลงในแท็ก `<ul id="equipment-list">`
+> - **Then** จะต้องมีแท็ก `<li>` ถูกสร้างขึ้นครบตามจำนวนอุปกรณ์ในข้อมูล โดยแต่ละชิ้นจะแสดงชื่ออุปกรณ์คู่กับคำว่า "ว่าง" (เมื่อ available เป็น true) หรือ "ถูกยืม" (เมื่อ available เป็น false)
